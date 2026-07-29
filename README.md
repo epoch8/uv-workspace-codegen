@@ -3,6 +3,8 @@
 A small tool that generates GitHub Actions workflows for packages in a
 workspace.
 
+Minimum supported uv version: `0.12.0`.
+
 ## Motivation
 
 When you keep multiple Python packages together in a single `uv`-based monorepo,
