@@ -5,6 +5,14 @@ All notable changes to the uv-workspace-codegen package will be documented in th
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.0] - 2026-07-29
+
+### Changed
+- **uv requirement updated to 0.12+**: The package now depends on `uv>=0.12.0` instead of pinning `uv==0.11.26`.
+
+### Verified
+- **Compatibility with uv 0.12.0**: Full test suite passes (`22 passed`) with uv 0.12.0.
+
 ## [0.9.1] - 2026-07-04
 
 ### Fixed
